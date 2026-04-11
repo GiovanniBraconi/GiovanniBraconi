@@ -1,19 +1,16 @@
 # Hi everyone 👋
+My name is **Giovanni (he/him)** and I'm a **Full Stack Engineer** specializing in high-performance Angular/.NET and React systems.
 
-My name is **Giovanni (he/him)** and I'm a **Full Stack Engineer @ MBS Engineering**!
-
-- 🕵️‍♂️ Currently working on [Crime Investigation Technologies](https://www.mbsengineering.it/language/en/home/)
-- 💙 Favorite language: Typescript
+- 🕵️‍♂️ Previously built an intelligence platform for the Anti-Mafia Directorate and Special Operations Unit
+- 🎮 Recently shipped cross-platform features for a React gaming platform reaching 35M+ unique players
+- 💙 Favorite language: TypeScript
 - 👾 Favorite hobby: Gaming!
 
-## Projects 🐧
-
-Here are the projects I contributed to ❤️:
-* [aspnetcore](https://github.com/dotnet/aspnetcore) is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.
-* [roslyn](https://github.com/dotnet/roslyn) is the open-source implementation of both the C# and Visual Basic compilers with an API surface for building code analysis tools.
+## Open Source Contributions 🔧
+Projects I've contributed to:
+* [aspnetcore](https://github.com/dotnet/aspnetcore) — contributed to MVC to Minimal APIs migration impacting 4.5M+ developers
+* [roslyn](https://github.com/dotnet/roslyn) — fixed critical Visual Studio IDE refactorings reaching 7.5M+ developers
 
 ## Contact 📬
-
-How to reach me: 
-* [Giovanni Braconi on LinkedIn](https://www.linkedin.com/in/giovannibraconi/)
+* [LinkedIn](https://www.linkedin.com/in/giovannibraconi/)
 * [giov.braconi@gmail.com](mailto:giov.braconi@gmail.com)
