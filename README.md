@@ -1,8 +1,8 @@
 # Hi everyone 👋
 My name is **Giovanni (he/him)** and I'm a **Full Stack Engineer** specializing in high-performance Angular/.NET and React systems.
 
-- 🕵️‍♂️ Previously built an intelligence platform for the Anti-Mafia Directorate and Special Operations Unit
-- 🎮 Recently shipped cross-platform features for a React gaming platform reaching 35M+ unique players
+- 🕵️‍♂️ Engineered features for an intelligence platform serving Italian law enforcement agencies, including the Anti-Mafia Directorate
+- 🎮 Collaborated on CrazyGames, a game platform reaching 35M+ unique players and 50M+ monthly hours of engagement
 - 💙 Favorite language: TypeScript
 - 👾 Favorite hobby: Gaming!
 
